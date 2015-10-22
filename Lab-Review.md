@@ -4,7 +4,7 @@
 
 ###Lab Focus
 
-* create 3 forms using each of the Rails standards. `form_for`, `form_tag`, and regular HTML `<form>`.
+* Create 3 forms using each of the Rails standards. `form_for`, `form_tag`, and regular HTML `<form>`.
 * Learn how to protect against CSRF (Cross-Site Request Forgery).
 
 The lab is already setup with the Models, and Controllers. Your focus is to create the three forms and add the ```protect_from_forgery with: :exception``` to the ApplicationController.
