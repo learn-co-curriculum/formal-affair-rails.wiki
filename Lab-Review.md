@@ -22,7 +22,7 @@ The lab is already setup with the Models, and Controllers. Your focus is to crea
 	+ We include the security token in requests and verify it on the server. 
 3. How to do it!?!?!?
 	+ Add one line to your ApplicationController
-	+ ```ruby protect_from_forgery with: :exception ```
+	+ ``` protect_from_forgery with: :exception ```
 	+ This line makes it so that when you use ```form_for``` and ```form_tag``` a CSRF token is automatically added to your form.
 
 	
