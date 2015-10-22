@@ -63,7 +63,7 @@ Example SYNTAX:
 <% end %>
 ```
 
-#### Searches - ```html <form> </form>```
+#### Searches - ```<form> </form>```
 * This is using regular HTML form tags ```<form>```
 * This form is submitting a POST request to a NON-restful route of ```/searches```.
 * The CSRF token is NOT automatically added like in the previous two forms.
